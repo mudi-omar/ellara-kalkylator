@@ -2,6 +2,9 @@
 
 Python-verktyg för grundläggande ellära: Ohms lag, elektrisk effekt, serie- och parallellkoppling samt aktiv effekt i trefassystem.
 
+## Resultat
+4 enhetstester täcker Ohms lag, effekt, serie-/parallellkoppling och trefaseffekt – alla godkända.
+
 ## Kör
 ```bash
 python ellara.py
